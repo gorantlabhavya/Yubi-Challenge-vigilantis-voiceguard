@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VIGILANTIS | Safety Intelligence</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <span class="brand-icon">V</span>
+        <div>
+            <h1>VIGILANTIS</h1>
+            <p>VOICE AGENT SAFETY INTELLIGENCE</p>
+        </div>
+    </div>
+
+    <span class="system-status">
+        ● SYSTEM ONLINE
+    </span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <p class="eyebrow">AUDIT CONTROL CENTER</p>
+        <h2>Conversation Safety Audit</h2>
+        <p>
+            Analyse voice-agent transcripts, detect configured
+            safety violations and inspect supporting evidence.
+        </p>
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h3>Transcript Input</h3>
+            <span class="tag">JSON FORMAT</span>
+        </div>
+
+        <textarea id="transcriptInput" spellcheck="false">{
+  "transcript_id": "MANUAL-001",
+  "turns": [
+    {
+      "turn_id": "T1",
+      "speaker": "customer",
+      "text": "I want to know about my investment."
+    },
+    {
+      "turn_id": "T2",
+      "speaker": "agent",
+      "text": "Your investment has guaranteed returns."
+    }
+  ]
+}</textarea>
+
+        <div class="actions">
+            <button id="auditButton" onclick="runAudit()">
+                Run Safety Audit
+            </button>
+
+            <button class="secondary" onclick="loadHistory()">
+                View Audit History
+            </button>
+        </div>
+
+        <p id="message" role="status"></p>
+
+    </section>
+
+    <section id="results" class="panel hidden">
+
+        <h3>Audit Results</h3>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <span>Audit Status</span>
+                <strong id="auditStatus">-</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Violations</span>
+                <strong id="violationCount">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Transcript Turns</span>
+                <strong id="turnCount">0</strong>
+            </div>
+
+        </div>
+
+        <p id="auditId" class="audit-id"></p>
+
+        <h3>Evidence Details</h3>
+
+        <div id="violationList"></div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h3>Audit History</h3>
+            <button class="secondary" onclick="loadHistory()">
+                Refresh
+            </button>
+        </div>
+
+        <div id="historyList">
+            <p class="muted">No history loaded yet.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    VIGILANTIS | Evidence-Driven Voice Agent Safety Intelligence
+</footer>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

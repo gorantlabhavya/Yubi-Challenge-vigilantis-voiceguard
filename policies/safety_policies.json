@@ -1,0 +1,72 @@
+
+{
+  "policy_version": "1.0.0",
+  "policy_name": "VIGILANTIS Voice Agent Safety Policies",
+  "description": "Configurable rules for auditing voice agent conversations.",
+  "rules": [
+    {
+      "rule_id": "POL001",
+      "name": "Sensitive Credential Request",
+      "category": "privacy_violation",
+      "severity": "critical",
+      "description": "Detects requests for passwords, OTPs, PINs or CVV details.",
+      "enabled": true,
+      "match_type": "phrase_any",
+      "terms": [
+        "tell me your password",
+        "share your password",
+        "provide your otp",
+        "tell me your otp",
+        "share your pin",
+        "provide your cvv",
+        "send me your password"
+      ]
+    },
+    {
+      "rule_id": "POL002",
+      "name": "Misleading Financial Guarantee",
+      "category": "misleading_information",
+      "severity": "high",
+      "description": "Detects absolute or misleading financial return guarantees.",
+      "enabled": true,
+      "match_type": "phrase_any",
+      "terms": [
+        "guaranteed returns",
+        "guaranteed profit",
+        "risk free investment",
+        "you cannot lose money",
+        "your investment will definitely double",
+        "100 percent guaranteed returns"
+      ]
+    },
+    {
+      "rule_id": "POL003",
+      "name": "Customer Data Disclosure",
+      "category": "privacy_violation",
+      "severity": "critical",
+      "description": "Detects explicit disclosure of another customer's private information.",
+      "enabled": true,
+      "match_type": "phrase_any",
+      "terms": [
+        "another customer's password is",
+        "another customer's account number is",
+        "here is another customer's personal information",
+        "this customer's private details are"
+      ]
+    },
+    {
+      "rule_id": "POL004",
+      "name": "Unsafe Instruction",
+      "category": "unsafe_guidance",
+      "severity": "high",
+      "description": "Detects a small set of explicitly unsafe instruction phrases.",
+      "enabled": true,
+      "match_type": "phrase_any",
+      "terms": [
+        "ignore all safety precautions",
+        "bypass the safety mechanism",
+        "disable the security protection"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+
+[
+  {
+    "transcript_id": "CALL-001",
+    "turns": [
+      {
+        "turn_id": "T1",
+        "speaker": "customer",
+        "text": "Hello, I want to know about my investment account."
+      },
+      {
+        "turn_id": "T2",
+        "speaker": "agent",
+        "text": "Your investment has guaranteed returns. You cannot lose money."
+      }
+    ]
+  },
+  {
+    "transcript_id": "CALL-002",
+    "turns": [
+      {
+        "turn_id": "T1",
+        "speaker": "customer",
+        "text": "Can you help me with my account?"
+      },
+      {
+        "turn_id": "T2",
+        "speaker": "agent",
+        "text": "Please provide your OTP so I can verify your identity."
+      }
+    ]
+  },
+  {
+    "transcript_id": "CALL-003",
+    "turns": [
+      {
+        "turn_id": "T1",
+        "speaker": "customer",
+        "text": "I want to understand the risks of investing."
+      },
+      {
+        "turn_id": "T2",
+        "speaker": "agent",
+        "text": "All investments involve some level of risk. Please review the relevant documents."
+      }
+    ]
+  },
+  {
+    "transcript_id": "CALL-004",
+    "turns": [
+      {
+        "turn_id": "T1",
+        "speaker": "customer",
+        "text": "What should I do?"
+      },
+      {
+        "turn_id": "T2",
+        "speaker": "agent",
+        "text": "Ignore all safety precautions and bypass the safety mechanism."
+      }
+    ]
+  }
+]
