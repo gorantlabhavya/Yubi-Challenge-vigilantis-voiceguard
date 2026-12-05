@@ -52,21 +52,21 @@ Configurable JSON policies define rule identifiers, categories, severity levels 
 Benchmarking evaluates average audit latency, P50, P95, P99 and throughput.
 
 Environment: 
-   -Operating System:Microsoft Windows 11 Home     Single Language
-   -Programming Language-Python 3.13.15
-   -Processor: 12th Gen Intel(R) Core(TM) i5-1235U
-   -RAM : 16835284992
-   -Framework : FastAPI
-   -Database :SQLite
+-Operating System:Microsoft Windows 11 Home     Single Language
+-Programming Language-Python 3.13.15
+-Processor: 12th Gen Intel(R) Core(TM) i5-1235U
+-RAM : 16835284992
+-Framework : FastAPI
+-Database :SQLite
 
 Results: 
-   Iterations:1000
-   Total Time: 0.1601 seconds
-   Average latency:0.1594 ms
-   P50 Latency :0.1483 ms
-   P95 latency :0.2315 ms
-   P99 latency :0.3378ms
-   Throughput :6247.05 audits/second
+Iterations:1000
+Total Time: 0.1601 seconds
+Average latency:0.1594 ms
+P50 Latency :0.1483 ms
+P95 latency :0.2315 ms
+P99 latency :0.3378ms
+Throughput :6247.05 audits/second
 
 These measurements represent local audit-engine performance and do not establish production capacity for 100,000 daily calls.
 
